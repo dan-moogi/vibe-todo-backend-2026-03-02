@@ -1,0 +1,25 @@
+{
+  "name": "to-do-backend",
+  "version": "1.0.0",
+  "description": "To-Do 백엔드 API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "todo",
+    "backend",
+    "api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "mongodb": "^6.12.0",
+    "mongoose": "^9.2.2"
+  }
+}
